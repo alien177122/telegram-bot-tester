@@ -1,0 +1,10 @@
+{
+  "name": "telegram-bot-tester",
+  "version": "0.1.0",
+  "description": "Mock Telegram Bot API server and test helpers for bot testing.",
+  "type": "module",
+  "scripts": { "dev": "node --loader tsx src/server.ts", "build": "tsc", "test": "vitest" },
+  "devDependencies": { "typescript": "^5.6.0", "tsx": "^4.0.0", "@types/node": "^22.0.0", "vitest": "^2.0.0" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/alien177122/telegram-bot-tester" }
+}
